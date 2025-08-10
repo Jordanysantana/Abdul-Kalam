@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body {
-    font-weight: 1.6;
+    line-height: 1.6;
     background-color: gainsboro;
 }
 .contenedor {
