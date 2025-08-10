@@ -1,0 +1,47 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-weight: 1.6;
+    background-color: gainsboro;
+}
+.contenedor {
+    background-color: ghostwhite;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: inset;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.contenedor2 {
+    background-color: ghostwhite;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+
+}
+h1 {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+h2 {
+    margin-bottom: 10px;
+}
+img {
+    height: 200px;
+    margin-bottom: 10px;
+}
+ul {
+    margin-left: 50px;
+
+}
+footer p {
+background-color: blue;
+color: white;
+text-align: center;
+padding: 20px;
+}
